@@ -7,7 +7,6 @@ import {
 } from '@mui/material';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import { useRouter } from 'next/navigation';
-import { PokemonCard } from '@pockeman/ui';
 import { usePokemonDetail, usePokemonList } from '@pockeman/hooks';
 export default function PokemonDetailPage({ params }: { params: { name: string } }) {
   const router = useRouter();
